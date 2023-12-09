@@ -1,5 +1,5 @@
 [package]
-name = "revive"
+name = "revive-cli"
 version = "0.1.0"
 edition = "2021"
 
@@ -8,4 +8,4 @@ edition = "2021"
 [dependencies]
 hex = { workspace = true }
 evmil = { workspace = true }
-ir-tac = { path = "../ir-tac" }
+revive-ir = { path = "../ir" }
